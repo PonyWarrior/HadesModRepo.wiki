@@ -1,1 +1,1 @@
-Welcome to the HadesModRepo wiki! test
+Welcome to the HadesModRepo wiki!
